@@ -49,7 +49,7 @@ if uploaded_file is not None:
         # Call the local model using Ollama's structured output mode
         # Works perfectly with models like gemma2, llama3, or mistral
         response = ollama.chat(
-            model='gemma2', # Ensure you have run `ollama run gemma2` in your terminal
+            model='llama3.2:3b', # Ensure you have run `ollama run gemma2` in your terminal
             messages=[
                 {"role": "system", "content": system_prompt},
                 {"role": "user", "content": f"Here is the contract text to audit:\n\n{contract_text}"}
